@@ -8,6 +8,6 @@ src directory contains all files (mostly JSX files) needed to build the React Ap
 
 api directory contains all files (mostly JS files) needed to start and run the NodeJS Express server.
 
-## public* directory
+## public directory
 
-public directory contains all files that can be accessed by the client. The directory does not appear in the repo : build it with either `gulp watch` (development) or `gulp build` (production).
+public directory contains all files that can be accessed by the client. Build it with either `gulp watch` (development) or `gulp build` (production).
