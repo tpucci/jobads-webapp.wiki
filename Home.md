@@ -6,4 +6,4 @@
 
 # Releases features and notes
 
-- [v0.1](Releases/v0.1)
+- [v0.1](v0.1)
