@@ -13,3 +13,5 @@
 - [v1.2](v1.2) : **(stable)**
 - [v1.3](v1.3)
 - [v1.4](v1.4) : 1 issue detected ([#1](../../issues/1))
+- [v1.6](v1.5) : 1 issue fixed ([#1](../../issues/1))
+- [v1.7](v1.7) : *New style*
