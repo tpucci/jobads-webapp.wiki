@@ -15,3 +15,4 @@
 - [v1.4](v1.4) : 1 issue detected ([#1](../../issues/1))
 - [v1.6](v1.5) : 1 issue fixed ([#1](../../issues/1))
 - [v1.7](v1.7) : *New style*
+- [v1.8](v1.8)
